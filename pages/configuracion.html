@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración – Guía HTML</title>
+    <link rel="stylesheet" href="../css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="branding">
+          <img src="../assets/logo.png" alt="Logo de la U.E.F. Dolores Sucre">
+          <div class="title-group">
+            <p>U.E.F. Dolores Sucre</p>
+            <h1>Guía Web: Aprende HTML</h1>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="basico.html">Básico</a></li>
+            <li><a href="intermedio.html">Intermedio</a></li>
+            <li><a href="avanzado.html">Avanzado</a></li>
+            <li><a href="practica.html">Práctica</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="juegos.html">Juegos</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="configuracion.html">Configuración</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <p class="breadcrumb"><a href="../index.html">Inicio</a> > Configuración</p>
+      <section class="card">
+        <h2>Configuración</h2>
+        <p>Personaliza la apariencia y administra tus datos guardados.</p>
+      </section>
+
+      <section class="card">
+        <h3>Tema</h3>
+        <p>El tema se guarda en tu navegador.</p>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="theme" value="light">
+            <span class="option-text">Claro</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="theme" value="dark">
+            <span class="option-text">Oscuro</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="theme" value="pastel">
+            <span class="option-text">Pastel</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Progreso</h3>
+        <p>Esto borrará tu progreso y puntajes guardados.</p>
+        <button class="btn primario" style="background:#c62828;border-color:#c62828" id="btn-reset-progress">Reiniciar progreso</button>
+      </section>
+
+      <section class="card">
+        <h3>Datos</h3>
+        <p>Restablece tema y progreso a valores iniciales.</p>
+        <button class="btn secundario" id="btn-reset-all">Restablecer todo</button>
+      </section>
+    </main>
+
+      <footer>
+  UNIDAD EDUCATIVAFISCAL “DOLORES SUCRE” <br>
+  Creado el 05 dejulio de1950 <br>
+  Decreto N` 1 Código <br>
+  AMIE: 09H01213-Distrito 09D06 <br>
+  Av. Martha Bucaram de Roldós,Km. 1 ½,Vía a Daule
+  </footer>
+    <button id="btn-top" aria-label="Ir arriba">↑</button>
+    <script src="../js/data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/diagnostics.js"></script>
+    <script>
+      (function () {
+        const radios = document.querySelectorAll('input[name="theme"]');
+        const btnReset = document.getElementById("btn-reset-progress");
+        const btnResetAll = document.getElementById("btn-reset-all");
+
+        function cargarTema() {
+          const current = window.storageAPI.getSettings().theme || "light";
+          radios.forEach((r) => {
+            r.checked = r.value === current;
+          });
+        }
+
+        function manejarCambioTema(e) {
+          window.storageAPI.setTheme(e.target.value);
+        }
+
+        function reiniciarProgreso() {
+          if (confirm("¿Seguro que deseas reiniciar el progreso?")) {
+            window.storageAPI.resetProgress();
+            alert("Progreso reiniciado");
+            window.location.href = "../index.html";
+          }
+        }
+
+        function reiniciarTodo() {
+          if (confirm("Esto borrará progreso y configuraciones. ¿Continuar?")) {
+            window.storageAPI.resetProgress();
+            localStorage.removeItem("ds_html_settings");
+            alert("Datos restablecidos");
+            window.location.href = "../index.html";
+          }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+          cargarTema();
+          radios.forEach((r) => r.addEventListener("change", manejarCambioTema));
+          btnReset?.addEventListener("click", reiniciarProgreso);
+          btnResetAll?.addEventListener("click", reiniciarTodo);
+        });
+      })();
+    </script>
+  </body>
+</html>

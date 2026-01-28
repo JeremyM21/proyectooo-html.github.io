@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA y Debug – Guía HTML</title>
+    <link rel="stylesheet" href="../css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="branding">
+          <img src="../assets/logo.png" alt="Logo de la U.E.F. Dolores Sucre">
+          <div class="title-group">
+            <p>U.E.F. Dolores Sucre</p>
+            <h1>Guía Web: Aprende HTML</h1>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="basico.html">Básico</a></li>
+            <li><a href="intermedio.html">Intermedio</a></li>
+            <li><a href="avanzado.html">Avanzado</a></li>
+            <li><a href="practica.html">Práctica</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="juegos.html">Juegos</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="configuracion.html">Configuración</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <p class="breadcrumb"><a href="../index.html">Inicio</a> > QA</p>
+      <section class="card">
+        <h2>Modo debug</h2>
+        <p>Para activar el panel de diagnóstico:</p>
+        <ul>
+          <li>Agrega <code>?debug=1</code> al final de la URL (ej: index.html?debug=1).</li>
+          <li>O haz clic en el botón “Activar debug”.</li>
+        </ul>
+        <button class="btn primario" id="activar-debug">Activar debug</button>
+        <button class="btn secundario" id="desactivar-debug">Desactivar debug</button>
+        <p>Checks incluidos: charset UTF-8, detección de mojibake, contraste de variables, overflow, imágenes sin alt.</p>
+      </section>
+    </main>
+
+      <footer>
+  UNIDAD EDUCATIVAFISCAL “DOLORES SUCRE” <br>
+  Creado el 05 dejulio de1950 <br>
+  Decreto N` 1 Código <br>
+  AMIE: 09H01213-Distrito 09D06 <br>
+  Av. Martha Bucaram de Roldós,Km. 1 ½,Vía a Daule
+  </footer>
+    <button id="btn-top" aria-label="Ir arriba">↑</button>
+    <script src="../js/data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/diagnostics.js"></script>
+    <script>
+      document.getElementById("activar-debug").addEventListener("click", () => {
+        localStorage.setItem("ds_debug", "1");
+        location.reload();
+      });
+      document.getElementById("desactivar-debug").addEventListener("click", () => {
+        localStorage.removeItem("ds_debug");
+        location.reload();
+      });
+    </script>
+  </body>
+</html>

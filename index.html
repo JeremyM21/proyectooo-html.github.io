@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Web: Aprende HTML – Inicio</title>
+    <link rel="stylesheet" href="./css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="branding">
+          <img src="./assets/logo.png" alt="Logo de la U.E.F. Dolores Sucre" >
+          <div class="title-group">
+            <p>U.E.F. Dolores Sucre</p>
+            <h1>Guía Web: Aprende HTML</h1>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Inicio</a></li> 
+            <li><a href="pages/basico.html">Básico</a></li> 
+            <li><a href="pages/intermedio.html">Intermedio</a></li> 
+            <li><a href="pages/avanzado.html">Avanzado</a></li> 
+            <li><a href="pages/practica.html">Práctica</a></li> 
+            <li><a href="pages/quiz.html">Quiz</a></li> 
+            <li><a href="pages/juegos.html">Juegos</a></li> 
+            <li><a href="pages/glosario.html">Glosario</a></li>
+            <li><a href="pages/recursos.html">Recursos</a></li>
+            <li><a href="pages/acerca.html">Acerca de</a></li> 
+            <li><a href="pages/configuracion.html">Configuración</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h2>Bienvenida a la guía</h2>
+        <p>
+          Este sitio fue creado para estudiantes de Primero de Informática que desean aprender HTML desde cero.
+          Aquí encontrarás explicaciones cortas, ejemplos listos para copiar y una zona de práctica que funciona
+          sin internet. Avanza por niveles, realiza ejercicios guiados y guarda tu progreso automáticamente en tu navegador.
+        </p>
+        <p>
+          La guía cubre la estructura básica de una página, elementos semánticos, formularios, multimedia y una mini
+          página personal. Cada tema incluye teoría breve, un ejemplo de código y un ejercicio validado al instante.
+        </p>
+        <div class="acciones-tema">
+          <a class="btn primario" href="pages/basico.html">Empezar Básico</a>
+          <a class="btn secundario" href="pages/practica.html">Ir a Práctica</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Cómo usar esta guía</h2>
+        <ul>
+          <li>Lee el nivel correspondiente (Básico, Intermedio o Avanzado) y revisa la teoría breve.</li>
+          <li>Abre el ejemplo, cópialo o modifica el código en la página de práctica.</li>
+          <li>Valida tus respuestas para obtener retroalimentación inmediata.</li>
+          <li>Marca los temas completados y realiza el quiz de cada nivel.</li>
+          <li>Consulta el glosario y los recursos recomendados cuando tengas dudas.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Rutas de aprendizaje</h2>
+        <div class="grid-rutas">
+          <article class="card">
+            <h3>Básico</h3>
+            <p>Aprende la estructura de una página, texto, listas, enlaces, imágenes y tablas simples.</p>
+            <a class="btn primario" href="pages/basico.html">Abrir nivel básico</a>
+          </article>
+          <article class="card">
+            <h3>Intermedio</h3>
+            <p>Profundiza en semántica, formularios accesibles, multimedia y buenas prácticas.</p>
+            <a class="btn primario" href="pages/intermedio.html">Abrir nivel intermedio</a>
+          </article>
+          <article class="card">
+            <h3>Avanzado</h3>
+            <p>Construye formularios completos, tablas con secciones y una mini página personal.</p>
+            <a class="btn primario" href="pages/avanzado.html">Abrir nivel avanzado</a>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Progreso</h2>
+        <div class="card">
+          <div class="nivel-progreso">
+            <p><strong>Básico</strong></p>
+            <div class="progress" data-progress-level="basico">
+              <div class="progress-fill"></div>
+              <span class="progress-label">0% completado</span>
+            </div>
+          </div>
+          <div class="nivel-progreso">
+            <p><strong>Intermedio</strong></p>
+            <div class="progress" data-progress-level="intermedio">
+              <div class="progress-fill"></div>
+              <span class="progress-label">0% completado</span>
+            </div>
+          </div>
+          <div class="nivel-progreso">
+            <p><strong>Avanzado</strong></p>
+            <div class="progress" data-progress-level="avanzado">
+              <div class="progress-fill"></div>
+              <span class="progress-label">0% completado</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  <footer>
+  UNIDAD EDUCATIVAFISCAL “DOLORES SUCRE” <br>
+  Creado el 05 dejulio de1950 <br>
+  Decreto N` 1 Código <br>
+  AMIE: 09H01213-Distrito 09D06 <br>
+  Av. Martha Bucaram de Roldós,Km. 1 ½,Vía a Daule
+  </footer>
+
+    <button id="btn-top" aria-label="Ir arriba">↑</button>
+    <script src="./js/data.js"></script>
+    <script src="./js/storage.js"></script>
+    <script src="./js/app.js"></script>
+    <script src="./js/diagnostics.js"></script>
+  </body>
+</html>

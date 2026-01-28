@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakout – Juegos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="branding">
+          <img src="../assets/logo.png" alt="Logo de la U.E.F. Dolores Sucre">
+          <div class="title-group">
+            <p>U.E.F. Dolores Sucre</p>
+            <h1>Guía Web: Aprende HTML</h1>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="basico.html">Básico</a></li>
+            <li><a href="intermedio.html">Intermedio</a></li>
+            <li><a href="avanzado.html">Avanzado</a></li>
+            <li><a href="practica.html">Práctica</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="juegos.html">Juegos</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="configuracion.html">Configuración</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <p class="breadcrumb"><a href="../index.html">Inicio</a> > <a href="juegos.html">Juegos</a> > Breakout</p>
+      <section class="card">
+        <h2>Breakout</h2>
+        <p>Mueve la paleta con flechas o A/D. Presiona P para pausar. Rompe todos los ladrillos antes de quedarte sin vidas.</p>
+        <div class="breakout-info">
+          <span id="bo-score">Puntos: 0</span>
+          <span id="bo-vidas">Vidas: 3</span>
+          <span id="bo-estado">Estado: En juego</span>
+          <span id="bo-dimensiones">Tamaño: 480x320</span>
+          <button class="btn secundario" id="bo-reiniciar">Reiniciar</button>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="breakout-canvas" width="480" height="320" aria-label="Juego Breakout"></canvas>
+        </div>
+      </section>
+    </main>
+
+      <footer>
+  UNIDAD EDUCATIVAFISCAL “DOLORES SUCRE” <br>
+  Creado el 05 dejulio de1950 <br>
+  Decreto N` 1 Código <br>
+  AMIE: 09H01213-Distrito 09D06 <br>
+  Av. Martha Bucaram de Roldós,Km. 1 ½,Vía a Daule
+  </footer>
+    <button id="btn-top" aria-label="Ir arriba">↑</button>
+    <script src="../js/data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/breakout.js"></script>
+    <script src="../js/diagnostics.js"></script>
+  </body>
+</html>

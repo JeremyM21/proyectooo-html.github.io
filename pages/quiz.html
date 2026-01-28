@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz – Guía HTML</title>
+    <link rel="stylesheet" href="../css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="branding">
+          <img src="../assets/logo.png" alt="Logo de la U.E.F. Dolores Sucre">
+          <div class="title-group">
+            <p>U.E.F. Dolores Sucre</p>
+            <h1>Guía Web: Aprende HTML</h1>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="basico.html">Básico</a></li>
+            <li><a href="intermedio.html">Intermedio</a></li>
+            <li><a href="avanzado.html">Avanzado</a></li>
+            <li><a href="practica.html">Práctica</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="juegos.html">Juegos</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="configuracion.html">Configuración</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <p class="breadcrumb"><a href="../index.html">Inicio</a> > Quiz</p>
+      <section class="card">
+        <h2>Evalúa tu aprendizaje</h2>
+        <p>Responde las preguntas de opción múltiple por nivel. El puntaje se guarda en tu navegador para que puedas comparar tus avances.</p>
+        <p id="ultimo-puntaje" class="alerta info" aria-live="polite">Último puntaje: -</p>
+        <label for="nivel-quiz">Selecciona un nivel:</label>
+        <select id="nivel-quiz"></select>
+        <p><a href="qa.html">Ver modo debug/QA</a></p>
+      </section>
+
+      <section id="quizContainer" class="quiz-grid"></section>
+      <div class="acciones-practica">
+        <button class="btn primario" id="btnGrade" type="button">Calificar</button>
+        <button class="btn secundario" type="button" id="btn-reintentar">Reintentar</button>
+      </div>
+      <div id="quizResult" class="alerta" aria-live="polite"></div>
+    </main>
+
+      <footer>
+  UNIDAD EDUCATIVAFISCAL “DOLORES SUCRE” <br>
+  Creado el 05 dejulio de1950 <br>
+  Decreto N` 1 Código <br>
+  AMIE: 09H01213-Distrito 09D06 <br>
+  Av. Martha Bucaram de Roldós,Km. 1 ½,Vía a Daule
+  </footer>
+    <button id="btn-top" aria-label="Ir arriba">↑</button>
+    <script src="../js/data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/diagnostics.js"></script>
+  </body>
+</html>
